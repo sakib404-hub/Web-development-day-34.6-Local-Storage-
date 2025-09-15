@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+    <style>
+      input {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <label for="product"></label>
+    <input type="text" id="product" placeholder="product" />
+    <br />
+    <label for="quantity"></label>
+    <input type="number" id="quantity" placeholder="quantity" />
+    <br />
+    <button onclick="handleaddproduct()">Add to Cart</button>
+    <!-- Adding the product  -->
+    <div>
+      <ul id="list"></ul>
+    </div>
+
+    <script src="js/cart.js"></script>
+  </body>
+</html>
